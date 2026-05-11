@@ -82,8 +82,8 @@ function Contact() {
             </p>
 
             <div className="space-y-3 text-gray-700">
-              <p>Email: hariomyadav777.com@gmail.com</p>
-              <p>Phone: +91 9369923637</p>
+              <p>Email: rajsharma.cse01@gmail.com</p>
+              <p>Phone: +91 9918911153</p>
               <p>Location: Prayagraj, India</p>
             </div>
 

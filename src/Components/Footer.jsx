@@ -15,7 +15,7 @@ function Footer() {
         
         {/* LEFT SECTION */}
         <div>
-          <h2 className="text-2xl font-bold text-white">Rituj Yadav</h2>
+          <h2 className="text-2xl font-bold text-white">Raj Sharma</h2>
           <p className="mt-4 text-gray-400 leading-relaxed">
             Passionate Full Stack Developer focused on building
             scalable applications using React & Spring Boot.
@@ -38,6 +38,11 @@ function Footer() {
               </a>
             </li>
             <li>
+              <a href="#experience" className="hover:text-blue-400 transition duration-300">
+                Experience
+              </a>
+            </li>
+            <li>
               <a href="#projects" className="hover:text-blue-400 transition duration-300">
                 Projects
               </a>
@@ -55,7 +60,7 @@ function Footer() {
           <h3 className="text-lg font-semibold text-white mb-4">Connect With Me</h3>
           <div className="flex space-x-4">
             <a
-              href="https://github.com/ritujyadav"
+              href="https://github.com"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gray-800 p-3 rounded-full hover:bg-blue-600 hover:text-white transition duration-300"
@@ -64,7 +69,7 @@ function Footer() {
               <FaGithub size={20} />
             </a>
             <a
-              href="https://linkedin.com/in/rituj-yadav-aa97512ba"
+              href="https://www.linkedin.com/in/-rajsharma-cse"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gray-800 p-3 rounded-full hover:bg-blue-600 hover:text-white transition duration-300"
@@ -73,7 +78,7 @@ function Footer() {
               <FaLinkedinIn size={20} />
             </a>
             <a
-              href="mailto:youremail@gmail.com"
+              href="mailto:rajsharma.cse01@gmail.com"
               className="bg-gray-800 p-3 rounded-full hover:bg-blue-600 hover:text-white transition duration-300"
               aria-label="Email"
             >
@@ -93,7 +98,7 @@ function Footer() {
           Back to Top
         </button>
         <p className="text-sm text-gray-500">
-          © {new Date().getFullYear()} Rituj Yadav. All rights reserved.
+          © {new Date().getFullYear()} Raj Sharma. All rights reserved.
         </p>
       </div>
     </footer>

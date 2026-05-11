@@ -25,7 +25,7 @@ function Home() {
         <div className="space-y-6">
 
           <h2 className="text-4xl md:text-5xl font-bold">
-            Hi, I'm <span className="text-blue-600">Rituj Yadav</span>
+            Hi, I'm <span className="text-blue-600">Raj Sharma</span>
           </h2>
 
           <h3 className="text-2xl font-semibold text-gray-700">
@@ -60,18 +60,14 @@ function Home() {
     </h4>
 
     <div className="flex gap-4 text-xl">
-      <a href="https://github.com/ritujyadav" target="_blank">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">
         <i className="hover:text-blue-600 cursor-pointer">
           <FaGithub />
         </i>
       </a>
 
-      <a href="https://linkedin.com/in/rituj-yadav-aa97512ba" target="_blank">
+      <a href="https://www.linkedin.com/in/-rajsharma-cse" target="_blank" rel="noopener noreferrer">
         <FaLinkedin className="hover:text-blue-600 cursor-pointer" />
-      </a>
-
-     <a href="https://t.me/hariomritujyadav" target="_blank">
-        <FaTelegram className="hover:text-blue-600 cursor-pointer" />
       </a>
     </div>
   </div>
@@ -95,7 +91,7 @@ function Home() {
           {/* Buttons */}
           <div className="flex gap-4">
             <a
-              href="#portfolio"
+              href="#projects"
               className="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700 transition"
             >
               View Projects
@@ -108,7 +104,7 @@ function Home() {
         {/* RIGHT SIDE IMAGE */}
         <div className="flex justify-center">
           <img
-            src="/Rk.png"
+            src="/Profile_img.png"
             alt="profile"
             className="w-72 md:w-96 rounded-full shadow-xl object-cover"
           />

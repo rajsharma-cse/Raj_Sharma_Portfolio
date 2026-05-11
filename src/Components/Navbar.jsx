@@ -14,22 +14,24 @@ function Navbar() {
         <div className="flex items-center gap-3 cursor-pointer">
           {/* ✅ PUBLIC FOLDER IMAGE */}
           <img
-            src="/rk-logo.png"
-            alt="Rituj Yadav Logo"
+            src="/raj-logo.png"
+            alt="Raj Sharma Logo"
             className="w-10 h-10 rounded-full"
           />
-          <h1 className="text-xl font-semibold">Rituj Yadav</h1>
+          <h1 className="text-xl font-semibold">Raj Sharma</h1>
         </div>
 
         {/* Desktop Menu */}
         <ul className="hidden md:flex space-x-8 font-medium text-gray-700">
           <li><a href="#home" className="hover:text-blue-600">Home</a></li>
           <li><a href="#about" className="hover:text-blue-600">About</a></li>
+          <li><a href="#experience" className="hover:text-blue-600">Experience</a></li>
+          <li><a href="#projects" className="hover:text-blue-600">Projects</a></li>
           <li><a href="#contact" className="hover:text-blue-600">Contact</a></li>
         </ul>
 
         {/* Resume Button */}
-        <a href="/My_Updated_Resume.pdf" target="_blank" rel="noopener noreferrer">
+        <a href="/Raj_Sharma_Resume.pdf" target="_blank" rel="noopener noreferrer">
           <button className="hidden md:block bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition duration-300 shadow-md">
             Resume
           </button>
@@ -57,6 +59,12 @@ function Navbar() {
           </li>
           <li>
             <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
+          </li>
+          <li>
+            <a href="#experience" onClick={() => setMenuOpen(false)}>Experience</a>
+          </li>
+          <li>
+            <a href="#projects" onClick={() => setMenuOpen(false)}>Projects</a>
           </li>
           <li>
             <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>

@@ -22,7 +22,7 @@ function About() {
           <div>
             <h2 className="text-3xl font-bold mb-3"> About</h2>
             <p className="text-gray-600 leading-relaxed">
-              I am Rituj Yadav, a passionate Full Stack Developer focused
+              I am Raj Sharma, a passionate Full Stack Developer focused
               on Java, Spring Boot, React and scalable backend systems.
               Enthusiastic in solving DSA problems and building
               real-world applications.
@@ -31,14 +31,13 @@ function About() {
 
           <div>
             <h2 className="text-green-500 font-semibold text-xl">
-             Education & Training
+             Education
             </h2>
 
             <ul className="text-gray-600 space-y-2">
-              <li>🎓 B.Tech CSE – United University</li>
-              <li>📘 Java Full Stack Development</li>
-              <li>📗 Data Structures & Algorithms</li>
-              <li>📙 Backend Engineering</li>
+              <li>🎓 B.Tech CSE – United University (2023–2027)</li>
+              <li>📘 Intermediate – Kendriya Vidyalaya No. 2 (2023)</li>
+              <li>📗 High School – Kendriya Vidyalaya No. 2 (2021)</li>
             </ul>
           </div>
 
@@ -50,14 +49,15 @@ function About() {
             <div className="flex flex-wrap gap-3">
               {[
                 "Java",
+                "Python",
+                "C",
+                "MySQL",
+                "JavaScript",
+                "HTML/CSS",
                 "Spring Boot",
                 "React",
-                "Tailwind",
-                "MySQL",
-                "Redis",
-                "Kafka",
-                "REST APIs",
-                "DSA",
+                "Hibernate",
+                "JUnit"
               ].map((skill) => (
                 <span
                   key={skill}
@@ -67,6 +67,18 @@ function About() {
                 </span>
               ))}
             </div>
+          </div>
+
+          <div>
+            <h2 className="text-green-500 font-semibold text-xl">
+              Certifications & Achievements
+            </h2>
+
+            <ul className="text-gray-600 space-y-2 list-disc list-inside mt-3">
+              <li>2nd Position — 49-Day Coding Voyage (Aug 2025)</li>
+              <li>3rd Position — Codehunt Inter-College Coding Competition (Nov 2024)</li>
+              <li>4th Position — AI Startup Event, GDG Prayagraj (Team VRIDDHI– Seniornest) (May 2024)</li>
+            </ul>
           </div>
 
         </div>
